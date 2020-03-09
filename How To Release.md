@@ -22,17 +22,16 @@ More information on how to release with Tycho can be found [here](https://wiki.e
     mvn clean release:prepare -DreleaseVersion=1.0.0 -DdevelopmentVersion=1.1.0-SNAPSHOT -DscmCommentPrefix="[#6] " -B
     mvn release:perform
 
-The release ZIP contains the following files:
-
-1. EXE file and Eclipse application (*plugins/* folder, *.ini* file etc.)
-1. *README.html* and *docs/* folder
-1. *LICENSE* file
-1. *Developer Manual.html* with contents of *README.md*
 
 
 # Post-Release Steps
 
-1. Find the ZIP file in *target/deploy/aasd*
+1. Find the ZIP file in *target/checkout/de.slothsoft.mp4spliterator.assembly/target/mp4spliterator-&lt;version>.zip*
+1. Check the release ZIP contains the following files:
+    - EXE file and Eclipse application (*plugins/* folder, *.ini* file etc.)
+    - *README.html* and *docs/* folder
+    - *LICENSE* file
+    - *Developer Manual.html* with contents of *README.md*
 2. Create a GitHub release from the freshly created tag; the description should be taken from the README.md
     - **Title:** v&lt;version>
     - **Description:** &lt;version description>: &#91;Issues](https://github.com/slothsoft/mp4-spliterator/milestone/x?closed=1)
