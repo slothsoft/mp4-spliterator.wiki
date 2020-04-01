@@ -7,6 +7,9 @@
 	<version>0.0.1-SNAPSHOT</version>
 
 	<build>
+
+		<!-- Create HTML Pages of Wiki Pages -->
+
 		<plugins>
 			<plugin>
 				<groupId>com.ruleoftech</groupId>
@@ -14,14 +17,52 @@
 				<version>2.1.0</version>
 				<executions>
 					<execution>
-						<phase>package</phase>
+						<phase>prepare-package</phase>
 						<goals>
 							<goal>generate</goal>
 						</goals>
 						<configuration>
 							<inputDirectory>${project.basedir}</inputDirectory>
 							<outputDirectory>${project.build.directory}</outputDirectory>
-							<!-- <headerHtmlFile>${basedir}/header.html</headerHtmlFile> <footerHtmlFile>${basedir}/footer.html</footerHtmlFile> -->
+							<headerHtmlFile>${basedir}/docs/header.html</headerHtmlFile>
+							<footerHtmlFile>${basedir}/docs/footer.html</footerHtmlFile>
+						</configuration>
+					</execution>
+				</executions>
+			</plugin>
+
+
+			<!-- Finish Test Plan -->
+
+			<plugin>
+				<groupId>com.google.code.maven-replacer-plugin</groupId>
+				<artifactId>replacer</artifactId>
+				<version>1.5.2</version>
+				<executions>
+					<execution>
+						<phase>prepare-package</phase>
+						<goals>
+							<goal>replace</goal>
+						</goals>
+						<configuration>
+							<basedir>${project.build.directory}/</basedir>
+							<includes>
+								<include>Test Plan.html</include>
+							</includes>
+							<replacements>
+								<replacement>
+									<token>%PAGE_TITLE%</token>
+									<value>Test Plan</value>
+								</replacement>
+								<replacement>
+									<token>%ADDITIONAL_LINKS%</token>
+									<value>&lt;li&gt;&lt;a href="https://github.com/slothsoft/mp4-spliterator/issues/37"&gt;#37 Create Test Plan&lt;/a&gt;&lt;/li&gt;</value>
+								</replacement>
+								<replacement>
+									<token>\[ \]</token>
+									<value>✅</value>
+								</replacement>
+							</replacements>
 						</configuration>
 					</execution>
 				</executions>
