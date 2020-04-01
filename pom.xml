@@ -59,7 +59,7 @@
 									<value>&lt;li&gt;&lt;a href="https://github.com/slothsoft/mp4-spliterator/issues/37"&gt;#37 Create Test Plan&lt;/a&gt;&lt;/li&gt;</value>
 								</replacement>
 								<replacement>
-									<token>\[ \]</token>
+									<token>☐</token>
 									<value>✅</value>
 								</replacement>
 							</replacements>
