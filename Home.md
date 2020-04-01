@@ -5,3 +5,4 @@ An overview of the **Developer Guide** can be found in the [README.md](https://g
 **Content:**
 
 * [How To Release](How-To-Release) - guide to release this application
+* [Test Plan](Test-Plan) - the most basic use cases that get tested
