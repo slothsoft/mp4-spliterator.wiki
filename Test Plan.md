@@ -2,8 +2,10 @@ This test plan was created for issue [#37 Create Test Plan](https://github.com/s
 
 **Note:**
 
+- 🗷 are automated tests, ☐ means the tests has to be manually 
 - file dialogs are OS resources and cannot be tested by SWTBot - so they are mocked in automated tests
    - so we should test these dialogs at least rudimentary in manual tests
+
 
 
 ## Installation
@@ -57,11 +59,10 @@ This test plan was created for issue [#37 Create Test Plan](https://github.com/s
 
 - **Precondition:** One of the "Installation" use cases was executed correctly. The application is still open.
 - **Automated Test:** [OtherTest](https://github.com/slothsoft/mp4-spliterator/blob/master/de.slothsoft.mp4spliterator.testplan/src/de/slothsoft/mp4spliterator/testplan/OtherTest.java)
-- **Release Test:** O.02
 
 
 |   #   | Use Case               | Windows | Linux |
 | :---- | ---------------------- | ------- | ----- |
 |  O.01 | **Open help**<br><ol><li>Open the help via _"Help → Help"_ → an editor displaying the help from the _docs/_ folder should open</li></ol> | 🗷 | 🗷 |
-|  O.02 | **Open online help**<br><ol><li>Delete the _docs/_ folder</li><li>Open the help via _"Help → Help"_ → an editor displaying the help from <https://slothsoft.github.io/mp4-spliterator/> should open</li></ol> | ☐ | ☐ |
+|  O.02 | **Open online help**<br><ol><li>Delete the _docs/_ folder</li><li>Open the help via _"Help → Help"_ → an editor displaying the help from <https://slothsoft.github.io/mp4-spliterator/> should open</li></ol> | 🗷 | 🗷 |
 |  O.03 | **Open about dialog**<br><ol><li>Open the about dialog via _"Help → About..."_ → a window displaying about information should open</li></ol> | 🗷 |🗷  |
