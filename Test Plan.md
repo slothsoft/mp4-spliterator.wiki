@@ -1,10 +1,15 @@
 This test plan was created for issue [#37 Create Test Plan](https://github.com/slothsoft/mp4-spliterator/issues/37) and partially automated in [#39 Automate Test Plan](https://github.com/slothsoft/mp4-spliterator/issues/39).
 
+**Note:**
+
+- file dialogs are OS resources and cannot be tested by SWTBot - so they are mocked in automated tests
+   - so we should test these dialogs at least rudimentary in manual tests
 
 
 ## Installation
 
-**Precondition:** Extract the application bundle once per use case.
+- **Precondition:** Extract the application bundle once per use case.
+- **Release Test:** all are to be tested manually
 
 
 |   #   | Use Case               | Windows | Linux |
@@ -18,6 +23,8 @@ This test plan was created for issue [#37 Create Test Plan](https://github.com/s
 
 - **Precondition:** One of the "Installation" use cases was executed correctly. The application is still open.
 - **Automated Test:** [VideoSplittingTest](https://github.com/slothsoft/mp4-spliterator/blob/master/de.slothsoft.mp4spliterator.testplan/src/de/slothsoft/mp4spliterator/testplan/VideoSplittingTest.java)
+- **Release Test:** test S.01.a just to be sure
+
 
 
 |   #   | Use Case               | Windows | Linux |
@@ -32,17 +39,29 @@ This test plan was created for issue [#37 Create Test Plan](https://github.com/s
 |  S.03 | **Export chapters twice**<br><ol><li>Open the file _with_chapters.mp4_ via _"File → Open Video..."_ → an editor displaying the three chapters, "Zero", "One", "Two" should open</li><li>Click "Export Chapters Separately" → after a moment the selected folder should open with three files: "1 Zero.mp4", "2 One.mp4", "3 Two.mp4"</li><li>Click "Export Chapters Separately" again and choose the same folder → after a moment the selected folder should open with three additional files: "1 Zero (2).mp4", "2 One (2).mp4", "3 Two (2).mp4"</li></ol> | 🗷 | 🗷 |
 
 
+
 ## Preferences
+
+- **Precondition:** One of the "Installation" use cases was executed correctly. The application is still open.
+- **Automated Test:** [PreferencesTest](https://github.com/slothsoft/mp4-spliterator/blob/master/de.slothsoft.mp4spliterator.testplan/src/de/slothsoft/mp4spliterator/testplan/PreferencesTest.java)
+- **Release Test:** no additional testing necessary
+
 
 |   #   | Use Case               | Windows | Linux |
 | :---- | ---------------------- | ------- | ----- |
-|  P.01 | **Change video folder**<br><ol><li>Open the preferences via _"Window → Preferences → General"_ → the preference page gets opened</li><li>Replace the file path of "Video Folder"</li><li>Click "Apply and Close" → the preference window closes and the view "Video Folder" displays the new folder</li></ol> | ☐ | ☐ |
+|  P.01 | **Change video folder**<br><ol><li>Open the preferences via _"Window → Preferences → General"_ → the preference page gets opened</li><li>Replace the file path of "Video Folder"</li><li>Click "Apply and Close" → the preference window closes and the view "Video Folder" displays the new folder</li></ol> | 🗷 | 🗷 |
+
 
 
 ## Other Use Cases
 
+- **Precondition:** One of the "Installation" use cases was executed correctly. The application is still open.
+- **Automated Test:** [OtherTest](https://github.com/slothsoft/mp4-spliterator/blob/master/de.slothsoft.mp4spliterator.testplan/src/de/slothsoft/mp4spliterator/testplan/OtherTest.java)
+- **Release Test:** O.02
+
+
 |   #   | Use Case               | Windows | Linux |
 | :---- | ---------------------- | ------- | ----- |
-|  O.01 | **Open help**<br><ol><li>Open the help via _"Help → Help"_ → an editor displaying the help from the _docs/_ folder should open</li></ol> | ☐ | ☐ |
+|  O.01 | **Open help**<br><ol><li>Open the help via _"Help → Help"_ → an editor displaying the help from the _docs/_ folder should open</li></ol> | 🗷 | 🗷 |
 |  O.02 | **Open online help**<br><ol><li>Delete the _docs/_ folder</li><li>Open the help via _"Help → Help"_ → an editor displaying the help from <https://slothsoft.github.io/mp4-spliterator/> should open</li></ol> | ☐ | ☐ |
-|  O.03 | **Open about dialog**<br><ol><li>Open the about dialog via _"Help → About..."_ → a window displaying about information should open</li></ol> | ☐ | ☐ |
+|  O.03 | **Open about dialog**<br><ol><li>Open the about dialog via _"Help → About..."_ → a window displaying about information should open</li></ol> | 🗷 |🗷  |
