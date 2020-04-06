@@ -1,4 +1,4 @@
-This guide was created for issue [#6 Release 1.0.0](https://github.com/slothsoft/mp4-spliterator/issues/6).
+_This guide was created for issue [#6 Release 1.0.0](https://github.com/slothsoft/mp4-spliterator/issues/6)._
 
 Changes to a regular Maven release are:
 
