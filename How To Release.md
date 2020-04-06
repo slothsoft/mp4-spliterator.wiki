@@ -36,3 +36,12 @@ More information on how to release with Tycho can be found [here](https://wiki.e
     - **Title:** v&lt;version>
     - **Description:** &lt;version description>: &#91;Issues](https://github.com/slothsoft/mp4-spliterator/milestone/x?closed=1)
 
+
+# New Milestone
+
+1. Create issues and add them to a new milestone
+1. Each milestone should have a release issue like [this](https://github.com/slothsoft/mp4-spliterator/issues/43)
+1. Each milestone should have a test issue like [this](https://github.com/slothsoft/mp4-spliterator/issues/26)
+1. Add new version to table in README.md
+
+
