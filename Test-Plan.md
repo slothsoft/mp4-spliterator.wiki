@@ -2,7 +2,7 @@ This test plan was created for issue [#37 Create Test Plan](https://github.com/s
 
 **Note:**
 
-- 🗷 are automated tests, ☐ means the tests has to be manually 
+- 🗷 are automated tests, ☐ means the test has to be executed manually 
 - file dialogs are OS resources and cannot be tested by SWTBot - so they are mocked in automated tests
    - so we should test these dialogs at least rudimentary in manual tests
 
